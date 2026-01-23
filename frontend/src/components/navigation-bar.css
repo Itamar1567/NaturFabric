@@ -1,0 +1,69 @@
+.main {
+  background-color: rgb(255, 255, 255);
+}
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 9rem;
+}
+.logo {
+  transform: rotate(-13deg);
+  color: rgb(0, 131, 0);
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+ul {
+  align-items: center;
+  display: flex;
+  gap: 3rem;
+  list-style: none;
+  padding: 0%;
+}
+
+.nav-other-btns {
+  align-items: center;
+  display: flex;
+  margin-left: auto;
+  gap: 15px;
+}
+.nav-hambur-bar {
+  display: none;
+}
+
+@media only screen and (max-width: 600px) {
+  .nav-bar-btns {
+    display: none;
+  }
+  .logo {
+    font-size: 25px;
+  }
+  .bar {
+    gap: 3rem;
+  }
+  .nav-other-btns {
+    margin: 0;
+  }
+  ul {
+    gap: 1rem;
+  }
+  .nav-hambur-bar {
+    display: block;
+  }
+  .nav-hambur-list {
+    position: absolute;
+    flex-direction: column;
+    border-style: solid;
+    background-color: white;
+    opacity: 0;
+    right: 0;
+    top: 75px;
+    padding: 2rem 0;
+    pointer-events: none;
+    width: 100%;
+    transition: opacity 250ms ease;
+  }
+
+  .nav-hambur-list.open {
+    pointer-events: auto;
+    opacity: 1;
+  }
+}
